@@ -27,7 +27,7 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0004_000.yaml, hash: 'sha256:294021ab078e82069d0f0b1e1dc69c549617e811dd74c29c5921cd1df11054c9'}
+  - {seq: 0, filename: KR6q0004_000.yaml, hash: 'sha256:1098956e16648e1fa47727be30c525de8974db69843726fbf3a0a4f7fd24f4cc'}
   - {seq: 1, filename: KR6q0004_001.yaml, hash: 'sha256:8843b51e177325fc18551b3e1689933221f091acf7ef6caa74b3acc94d4390bb'}
   - {seq: 2, filename: KR6q0004_002.yaml, hash: 'sha256:3edbe3c7dc45ea825bcd170c731890ad09316fdefd1c9dbbf0ac5af83d7907fa'}
   - {seq: 3, filename: KR6q0004_003.yaml, hash: 'sha256:ac7a38bc6c7263c6fe8dd7a0d72198aca1d1d11bae251fba4d3c9a264c3373ab'}
@@ -59,7 +59,7 @@ assets:
   - {seq: 29, filename: KR6q0004_029.yaml, hash: 'sha256:823336955a7ab3b4f688c2b3fdfcbac114ddc6d5bb05f0541c4db503fbac97ed'}
   - {seq: 30, filename: KR6q0004_030.yaml, hash: 'sha256:9447634f1d31c4316c9e808bb06537f158b7e1914c56620cf62c0453577f2ea8'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0004_000.markers.yaml, hash: 'sha256:a1a0df18298d3bb0b179ba1dab1a4436c4ea39fbf063c0ccb063fcb805bd46d5'}
+  - {seq: 0, role: markers, filename: assets/KR6q0004_000.markers.yaml, hash: 'sha256:0d2a511ed5cead2533d3e7ace59abda247da98e967ea615fb64b943c82d5c570'}
   - {seq: 1, role: markers, filename: assets/KR6q0004_001.markers.yaml, hash: 'sha256:914f84bce66c0e59ad976a56be234b5cdc504ada1d2fd09c1a86cf83237ce020'}
   - {seq: 2, role: markers, filename: assets/KR6q0004_002.markers.yaml, hash: 'sha256:caa9b0e2bc84f4ac7cc6dfecbb8fdb683e438c34bacc85bf3912167f6bc135c1'}
   - {seq: 3, role: markers, filename: assets/KR6q0004_003.markers.yaml, hash: 'sha256:7ea6c0f581f9273ce6bb5942c1e7909abda54bd3d2225393b3da848803393656'}
@@ -95,7 +95,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0004_X_000-mulu-1
     span:
-    - front
+    - body
     - 63
     - 63
   label: 天聖廣燈錄都帙目錄 〔宋實〕
@@ -105,7 +105,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0004_X_000-mulu-2
     span:
-    - front
+    - body
     - 5117
     - 5117
   label: No. 1553-A 御製天聖廣燈錄序 〔宋實〕
@@ -5991,7 +5991,7 @@ table_of_contents:
   label: 東京景德寺僧志言
   type: mulu
   level: 1
-hash: sha256:594459b331ea86886b0a1575c260198e60180fe1de7f6012edcbcbfdbf07b7e4
+hash: sha256:ad1cd0adfb9e252186d7c727e7d383ed4f99e5fcf64c5926eed63621620f90c9
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
